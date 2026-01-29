@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>cursos </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blaz Adobe | Cursos de Diseño</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-adobe">
+
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2 cursor-pointer" onclick="navigateTo('inicio')">
+                <div class="bg-red-600 text-white p-2 rounded-lg font-bold text-xl shadow-lg shadow-red-600/20">B</div>
+                <span class="text-2xl font-extrabold tracking-tighter text-[#0e131f]">BLAZ ADOBE</span>
+            </div>
+            
+            <div class="hidden md:flex gap-8 items-center">
+                <button onclick="navigateTo('inicio')" class="nav-link active flex items-center gap-2 transition-all hover:text-red-500 font-semibold text-[#0e131f]" data-page="inicio">
+                    <i data-lucide="home" class="w-4 h-4"></i> Inicio
+                </button>
+                <button onclick="navigateTo('cursos')" class="nav-link flex items-center gap-2 transition-all hover:text-red-500 font-semibold text-[#0e131f]" data-page="cursos">
+                    <i data-lucide="layers" class="w-4 h-4"></i> Cursos
+                </button>
+                <button onclick="navigateTo('nosotros')" class="nav-link flex items-center gap-2 transition-all hover:text-red-500 font-semibold text-[#0e131f]" data-page="nosotros">
+                    <i data-lucide="users" class="w-4 h-4"></i> Nosotros
+                </button>
+                <button onclick="navigateTo('galeria')" class="nav-link flex items-center gap-2 transition-all hover:text-red-500 font-semibold text-[#0e131f]" data-page="galeria">
+                    <i data-lucide="layout-grid" class="w-4 h-4"></i> Galería
+                </button>
+                <button onclick="navigateTo('contactos')" class="nav-link flex items-center gap-2 transition-all hover:text-red-500 font-semibold text-[#0e131f]" data-page="contactos">
+                    <i data-lucide="mail" class="w-4 h-4"></i> Contactos
+                </button>
+            </div>
+
+            <button onclick="navigateTo('contactos')" class="bg-red-600 hover:bg-red-700 text-white px-7 py-2.5 rounded-full font-bold transition-all hidden sm:block shadow-lg shadow-red-600/30">
+                Inscríbete
+            </button>
+        </div>
+    </nav>
+
+    <main class="mt-20 min-h-screen">
+
+        <section id="inicio" class="page-section active px-4 py-12 md:py-24">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-center md:text-left">
+                    <span class="text-red-600 font-bold tracking-widest uppercase text-xs bg-red-50 px-3 py-1 rounded-full">Certificación Profesional</span>
+                    <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-[#0e131f]">Domina el Arte con <span class="text-red-600">Adobe</span></h1>
+                    <p class="text-slate-600 text-lg max-w-lg mx-auto md:mx-0 leading-relaxed">
+                        Aprende con la metodología Blaz. De cero a experto con proyectos de nivel industrial liderados por especialistas.
+                    </p>
+                    <div class="flex flex-wrap justify-center md:justify-start gap-4 pt-4">
+                        <button onclick="navigateTo('cursos')" class="bg-[#0e131f] text-white px-8 py-4 rounded-xl font-bold hover:bg-slate-800 transition-all shadow-xl shadow-slate-900/10">Ver Programas</button>
+                        <button onclick="navigateTo('galeria')" class="border border-slate-200 bg-white px-8 py-4 rounded-xl font-bold text-slate-700 hover:border-red-600 hover:text-red-600 transition-all">Ver Galería</button>
+                    </div>
+                </div>
+                <div class="flex justify-center relative">
+                    <div class="relative w-full max-w-md">
+                        <div class="absolute -top-10 -left-10 w-40 h-40 bg-red-600/5 blur-3xl rounded-full"></div>
+                        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=800&auto=format&fit=crop" alt="Diseño Adobe Profesional" class="hero-image rounded-3xl shadow-2xl relative z-10 border border-white">
+                        <div class="absolute -bottom-6 -right-6 bg-white border border-slate-100 p-4 rounded-2xl z-20 shadow-xl">
+                            <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider text-[#0e131f]">
+                                <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
+                                <span>Matrículas Abiertas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cursos" class="page-section px-4 py-16 md:py-24">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16 space-y-4">
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-[#0e131f]">Especialízate en <span class="text-red-600">Adobe CC</span></h2>
+                    <p class="text-slate-500 max-w-2xl mx-auto">Domina las herramientas estándar de la industria creativa con nuestros cursos prácticos y actualizados.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="course-card p-8 rounded-[2.5rem]">
+                        <div class="w-12 h-12 bg-orange-600/10 text-orange-600 rounded-xl flex items-center justify-center mb-6">
+                            <i data-lucide="pen-tool"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-[#0e131f]">Illustrator</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Crea logotipos, iconos y gráficos vectoriales escalables con precisión profesional.</p>
+                    </div>
+
+                    <div class="course-card p-8 rounded-[2.5rem]">
+                        <div class="w-12 h-12 bg-blue-600/10 text-blue-600 rounded-xl flex items-center justify-center mb-6">
+                            <i data-lucide="image"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-[#0e131f]">Photoshop</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Domina la edición fotográfica, el retoque digital y la composición de imágenes.</p>
+                    </div>
+
+                    <div class="course-card p-8 rounded-[2.5rem]">
+                        <div class="w-12 h-12 bg-indigo-600/10 text-indigo-600 rounded-xl flex items-center justify-center mb-6">
+                            <i data-lucide="clapperboard"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-[#0e131f]">After Effects</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Crea efectos visuales (VFX) y motion graphics impactantes para cine y RRSS.</p>
+                    </div>
+
+                    <div class="course-card p-8 rounded-[2.5rem]">
+                        <div class="w-12 h-12 bg-purple-600/10 text-purple-600 rounded-xl flex items-center justify-center mb-6">
+                            <i data-lucide="film"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-[#0e131f]">Premiere Pro</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Edición de video profesional, corrección de color y flujo de trabajo narrativo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="page-section px-4 py-16 md:py-24">
+            <div class="max-w-6xl mx-auto space-y-20">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div class="space-y-6 text-center md:text-left">
+                        <h2 class="text-4xl font-bold text-[#0e131f]">Blaz Adobe: <span class="text-red-600">Aprendizaje Real</span></h2>
+                        <p class="text-slate-600 text-lg leading-relaxed">Diseñado para cerrar la brecha entre el conocimiento técnico y la creatividad.</p>
+                        <div class="grid grid-cols-2 gap-6 pt-4">
+                            <div class="p-6 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                                <h4 class="text-3xl font-bold text-red-600">100%</h4>
+                                <p class="text-slate-500 text-sm">Práctico</p>
+                            </div>
+                            <div class="p-6 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                                <h4 class="text-3xl font-bold text-red-600">Premium</h4>
+                                <p class="text-slate-500 text-sm">Contenido</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl border border-slate-100 space-y-4 shadow-sm">
+                        <h3 class="font-bold text-xl flex items-center gap-2 text-[#0e131f]"><i data-lucide="target" class="text-red-600"></i> Metodología</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Desarrollo de portafolio profesional y asesorías directas.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-100 rounded-[3rem] p-8 md:p-16 relative overflow-hidden shadow-xl">
+                    <div class="absolute top-0 right-0 w-96 h-96 bg-red-600/5 blur-[120px] rounded-full"></div>
+                    <div class="flex flex-col md:flex-row gap-12 items-center relative z-10">
+                        <div class="w-56 h-56 md:w-80 md:h-80 shrink-0 rounded-[2.5rem] overflow-hidden border-8 border-slate-50 shadow-sm">
+                            <img src="https://i.imgur.com/xY9QgmN.jpeg" alt="Jonnathan" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700">
+                        </div>
+                        <div class="space-y-6 text-left">
+                            <div>
+                                <h2 class="text-4xl font-extrabold tracking-tight text-[#0e131f]">Jonnathan Rodríguez Asencio</h2>
+                                <p class="text-red-600 font-bold text-xl mt-2 uppercase tracking-widest">Diseñador Gráfico | 23 años</p>
+                            </div>
+                            <div class="bg-slate-50 p-8 rounded-3xl border-l-8 border-red-600 border border-slate-100">
+                                <h4 class="text-[#0e131f] font-bold mb-3 flex items-center gap-2"><i data-lucide="quote" class="w-5 h-5 text-red-600"></i> Nuestra Historia</h4>
+                                <p class="italic text-slate-600 text-lg leading-relaxed">"A los 16 años, pasé tres noches seguidas sin dormir intentando descifrar cómo funcionaban las máscaras de capa..."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="page-section px-4 py-16 md:py-24">
+            <div class="max-w-7xl mx-auto space-y-16">
+                <div class="text-center md:text-left">
+                    <h2 class="text-4xl font-bold mb-2 text-[#0e131f]">Galería de Proyectos</h2>
+                    <p class="text-slate-500">Inspírate con el trabajo realizado en nuestros cursos</p>
+                </div>
+
+                <div class="video-container relative aspect-video w-full bg-[#0e131f]">
+                    <iframe 
+                        class="absolute top-0 left-0 w-full h-full"
+                        src="https://www.youtube.com/embed/Fp9IDByIsfE?si=li55sy6jjRsUdi1n" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe>
+                    <div class="absolute top-4 left-4 bg-red-600 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg pointer-events-none">
+                          Introducción
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="group relative overflow-hidden rounded-3xl aspect-square bg-white border border-slate-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Proyecto 1">
+                    </div>
+                    <div class="group relative overflow-hidden rounded-3xl aspect-square bg-white border border-slate-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Proyecto 2">
+                    </div>
+                    <div class="group relative overflow-hidden rounded-3xl aspect-square bg-white border border-slate-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Proyecto 3">
+                    </div>
+                    <div class="group relative overflow-hidden rounded-3xl aspect-square bg-white border border-slate-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Proyecto 4">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contactos" class="page-section px-4 py-16 md:py-24">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+                <div class="space-y-8">
+                    <h2 class="text-4xl font-bold text-[#0e131f]">Inicia tu <span class="text-red-600">viaje</span></h2>
+                    <form class="space-y-4" onsubmit="event.preventDefault(); alert('Solicitud enviada');">
+                        <div class="grid grid-cols-2 gap-4">
+                            <input type="text" placeholder="Nombre" class="w-full bg-white border border-slate-200 rounded-xl p-4 focus:outline-none focus:border-red-600 transition-all">
+                            <input type="email" placeholder="Email" class="w-full bg-white border border-slate-200 rounded-xl p-4 focus:outline-none focus:border-red-600 transition-all">
+                        </div>
+                        <select class="w-full bg-white border border-slate-200 rounded-xl p-4 focus:outline-none focus:border-red-600 text-slate-500">
+                            <option>Curso de Photoshop</option>
+                            <option>Curso de Illustrator</option>
+                            <option>Curso de After Effects</option>  
+                            <option>Curso de Premiere Pro</option>                          
+                            <option>Pack Blaz Pro</option>
+                        </select>
+                        <textarea rows="4" placeholder="Metas..." class="w-full bg-white border border-slate-200 rounded-xl p-4 focus:outline-none focus:border-red-600 transition-all"></textarea>
+                        <button class="bg-red-600 hover:bg-red-700 w-full py-4 rounded-xl font-bold text-lg shadow-xl shadow-red-600/30 text-white transition-all">Enviar Solicitud</button>
+                    </form>
+                </div>
+                <div class="space-y-6">
+                    <h2 class="text-2xl font-bold flex items-center gap-2 text-[#0e131f]"><i data-lucide="map" class="text-red-600"></i> Ubicación</h2>
+                    <div class="map-container h-[400px]">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127572.42013847847!2d-79.94812854275066!3d-2.18196884849206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902d13cce558f6bb%3A0x70529606d1947b9!2sGuayaquil%2C%20Ecuador!5e0!3m2!1ses!2sec!4v1700000000000!5m2!1ses!2sec" width="100%" height="100%" style="border:0;" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-slate-100 py-16 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="flex items-center gap-2">
+                <div class="bg-red-600 text-white p-1 rounded font-bold">B</div>
+                <span class="font-bold text-xl text-[#0e131f]">BLAZ ADOBE</span>
+            </div>
+            <p class="text-slate-400 text-xs">© 2026 Blaz Adobe. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <div class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-white/95 border border-slate-100 px-6 py-4 rounded-[2rem] md:hidden flex gap-8 z-50 shadow-xl backdrop-blur-xl">
+        <button onclick="navigateTo('inicio')" class="mobile-nav text-red-600" data-page="inicio"><i data-lucide="home" class="w-6 h-6"></i></button>
+        <button onclick="navigateTo('cursos')" class="mobile-nav text-slate-400" data-page="cursos"><i data-lucide="layers" class="w-6 h-6"></i></button>
+        <button onclick="navigateTo('nosotros')" class="mobile-nav text-slate-400" data-page="nosotros"><i data-lucide="users" class="w-6 h-6"></i></button>
+        <button onclick="navigateTo('galeria')" class="mobile-nav text-slate-400" data-page="galeria"><i data-lucide="layout-grid" class="w-6 h-6"></i></button>
+        <button onclick="navigateTo('contactos')" class="mobile-nav text-slate-400" data-page="contactos"><i data-lucide="mail" class="w-6 h-6"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

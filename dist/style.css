@@ -1,0 +1,82 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap");
+body {
+  font-family: "Inter", sans-serif;
+  scroll-behavior: smooth;
+  background-color: #f8fafc;
+  color: #0e131f;
+  overflow-x: hidden;
+}
+
+/* Animación de la imagen principal (Flotante) */
+@keyframes float {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(1deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+.hero-image {
+  animation: float 6s ease-in-out infinite;
+  filter: drop-shadow(0 15px 30px rgba(14, 19, 31, 0.15));
+}
+
+/* Transiciones de secciones - Sistema SPA */
+.page-section {
+  display: none;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease-out;
+}
+
+.page-section.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Estilo para los botones activos en el nav */
+.nav-link.active {
+  color: #ef4444;
+  position: relative;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #ef4444;
+}
+
+/* Estilo para el mapa y contenedores de video */
+.map-container, .video-container {
+  border-radius: 1.5rem;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+/* Utilidad para fondos consistentes con degradado sutil */
+.bg-gradient-adobe {
+  background: radial-gradient(circle at top right, rgba(239, 68, 68, 0.05), transparent);
+}
+
+/* Hover de tarjetas de cursos */
+.course-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  border-color: #ef4444;
+  box-shadow: 0 20px 40px -20px rgba(14, 19, 31, 0.1);
+}
